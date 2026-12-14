@@ -23,22 +23,22 @@ Per ronde bevroegen we vier mensen die regelmatig aan een bureau werken (R1–R4
 
 We testten eerst de geluiden en daarna de schermanimaties. We toonden de voorwerpen als laatste om de reacties op de signalen zo min mogelijk te beïnvloeden.
 
-[lees het volledige protocol van wave 1](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%201%20-%20protocol.pdf)
-
 | Testmateriaal | Opdracht | Wat wilden we achterhalen? |
 | --- | --- | --- |
 | 6 geluidsfragmenten van ongeveer 5 seconden | Beschrijf de eerste reactie en vergelijk die met de ervaring na herhaling. | Wanneer zet een geluid aan tot pauzeren en wanneer wekt het irritatie op? |
 | 10 Figma-animaties van ongeveer 15 seconden | Vergelijk pop-ups, schermfilters en tijdsindicaties. Kies twee favorieten. | Welke melding valt op zonder het werk te hinderen? |
 | schetsen van 13 mogelijke vormgevingen in een powerpoint | Vergelijk elk voorwerp tijdens het werken en bij de pauze. Geef scores op vijf voor aantrekkelijkheid, duidelijkheid en geschiktheid voor de werkplek. | Welke verandering begrijpen gebruikers en wat zouden ze op hun bureau zetten? |
 
+[lees het volledige protocol van wave 1](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%201%20-%20protocol.pdf)
+
 ### Wave 2 – De uil bedienen
 
 We toonden zes nieuwe abstractere ontwerpen van de uil, van A tot F. Bij varianten van hetzelfde ontwerp vroegen we wat het verschil maakte voor de herkenbaarheid. Vervolgens gebruikte iedereen hetzelfde eenvoudige model, een kartonnen cilinder met getekende ogen en snavel. hier voerden ze simpele interacties op uit om te testen wat de meest voor de hand liggende plaatsen zijn om simpel mee te kunnen werken met ons product. de Theorie gezien in de lessen over interaction design deed ons nadenken over de beste manier dat we de gebruikers kunnen laten interageren met het product. Voornamelijk het '5-sensen design' van Jinsop Lee (Human Senses & Interfaces, 2026)bracht ons tot de realisatie dat we als ondersteuning of alternatief voor geluid in ons product ook trillingen konden gebruiken. wat een extra zintuig toevoegd aan de signalen dat ons product kan geven.
 
-[lees het volledige protocol van wave 2](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%202%20-%20protocol.pdf)
 
 De deelnemers probeerden onder meer een tik op de kop, een druk op de snavel en een draaibeweging uit. We vroegen eerst wat ze verwachtten dat er zou gebeuren. Daarna bespraken we vijf reacties van de uil en vergeleken we geluid met trillingen.
 
+[lees het volledige protocol van wave 2](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%202%20-%20protocol.pdf)
 
 <p align="center">
     <img src="../img/interview_wave_2_foto.jpeg">
