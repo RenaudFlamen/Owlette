@@ -1,26 +1,40 @@
-# Zablurb
-*Omschrijving van je concept in 1 zin. Bijvoorbeeld: Zablurb (naam van je product), een slimme stofzuiger die eenzaamheid tegengaat bij alleenstaande senioren. Dit is de 'value promise', die in 1 sterke zin zegt wat je product doet, duidelijk voor iemand die je project nog niet kende. Voeg deze zelfde omschrijving ook toe aan Github (rechtsboven bij 'about' op het tandwiel klikken).*
+# Owlette
 
+Owlette is een slim bureauobject in de vorm van een uil, gekoppeld aan computersoftware, dat computerwerkers helpt om op zelfgekozen momenten daadwerkelijk pauze te nemen door middel van subtiele fysieke signalen en een tijdelijke schermblokkering.
 
-> 🛠️ Built by `Renaud Flamen` & `Stan Margot`  
->🔥 Supervised by prof. dr. Bas Baccarne, Yannick Christiaens & Wouter Devriese    
->🌱 Grown at Ghent University, Belgium 🏛️ Industrial Design Engineering   
->👥 [Overview of all projects](https://github.com/basbaccarne/human-centered-design)
-
+> 🛠️ Built by `Renaud Flamen` & `Stan Margot`
+>
+> 🔥 Supervised by prof. dr. Bas Baccarne, Yannick Christiaens & Wouter Devriese
+>
+> 🌱 Grown at Ghent University, Belgium 🏛️ Industrial Design Engineering
+>
+> 👥 [Overview of all projects](https://github.com/basbaccarne/human-centered-design)
 
 ## Samenvatting
-Max 500 woorden. Beschrijf je project in het kort, waarbij je deze vragen zeker beantwoordt:   
-(in deze samenvatting moet een lezer de essentie meekrijgen van de volledige GitHub zonder deze te moeten lezen)   
 
-- Wat is het probleem? (cfr. 'wie heeft welk probleem?').
-- Hoe heb je dit onderzocht? Hoe zag jouw proces eruit om tot een oplossing te komen? Als je onderzoeksmethoden vermeldt, geef ook altijd de steekproefgrootte mee (vb. *"Op basis van contextual inquiries (N=5) werden nachtelijke patronen en de emotionele beleving onderzocht."*)
-- Wat is/doet/belooft jouw oplossing en hoe lost jouw oplossing het probleem op? Zorg dat een leek begrijpt wat je product is en welke functies het heeft (hoe maakt houw product de value promise waar?).
-- Geannoteerde hero sketches/renders/images, zoals bijvoorbeeld.
+Tijdens computerwerk vergeten of uitstellen mensen regelmatig om pauze te nemen. Dit gebeurt niet noodzakelijk omdat ze geen pauze willen, maar omdat ze volledig opgaan in hun werk, eerst een taak willen afronden of door werkdruk geen geschikt moment vinden. Hierdoor blijven ze soms langdurig achter hun computer zitten, ondanks hun intentie om regelmatig te pauzeren.
+
+Binnen het project *Rethink the Desk* onderzochten we hoe we computerwerkers kunnen helpen om hun zelfgekozen pauzes daadwerkelijk te nemen, op een moment dat past bij hun werk.
+
+Het project begon met probleemonderzoek aan de hand van drie interviews (N=3), benchmarking van tien bestaande producten en deskresearch op basis van tien bronnen. Vervolgens voerden we twee onderzoekswaves uit met telkens vier deelnemers (N=4 per wave). In wave 1 onderzochten we verschillende geluiden, digitale schermindicaties en alternatieven voor een fysieke pauzeherinnering. In wave 2 richtten we ons op de vormgeving, fysieke interacties en signalen van het gekozen concept.
+
+Uit het onderzoek bleek dat gebruikers nood hebben aan een pauzesysteem dat rekening houdt met hun persoonlijke werkritme en werkomgeving. Een herinnering alleen volstaat niet altijd om daadwerkelijk te stoppen. Bovendien moeten signalen voldoende duidelijk zijn zonder collega's te storen of de concentratie onnodig te onderbreken.
+
+De oplossing is **Owlette**: een fysieke uil voor op het bureau die samenwerkt met software op de computer. Gebruikers stellen zelf hun gewenste werk- en pauzeduur in. Wanneer het einde van een werkperiode nadert, lichten de ogen van de uil subtiel op als vooraankondiging. Zodra de ingestelde werktijd verstreken is, geeft de uil een lichte trilling. Dit signaal kan herhaald worden om de gebruiker aan de pauze te herinneren. De gebruiker kan de pauze zelf starten door op het hoofd van de uil te tikken. Vervolgens verschijnt een centrale melding op het computerscherm en wordt het scherm tijdelijk geblokkeerd, zodat de gebruiker niet gewoon verderwerkt tijdens de pauze.
+
+Naast deze hoofdinteractie beschikt Owlette over bijkomende fysieke bediening: de snavel indrukken en het hoofd draaien. Zo combineert het concept een herkenbaar fysiek bureauobject met digitale ondersteuning. Er werd bewust gekozen voor licht en trilling in plaats van geluid, zodat het product ook in gedeelde kantooromgevingen en tijdens vergaderingen gebruikt kan worden.
+
+De onderzoeksresultaten geven eerste voorkeuren en reacties van deelnemers weer. Of Owlette gebruikers effectief vaker doet pauzeren en hoe goed het systeem in de dagelijkse werkomgeving functioneert, moet in een volgende fase met een werkend prototype worden onderzocht.
+
+## Hero image
+
+<!-- Vervang onderstaande afbeelding door jullie definitieve render of conceptvisual. -->
+
 <p align="center">
-  <img src="img/hero_example.png" width="100%">
+  <img src="img/hero_owlette.png" width="100%" alt="Owlette - fysieke uil als slimme pauzeassistent op een bureau">
 </p>
 
-Maak gebruik van bronverwijzingen bij claims die je maakt (vb. een stelling als *"Slaapregressie bij jonge kinderen vormt een terugkerend probleem voor gezinnen."*) ([zie APA stijl](https://www.scribbr.nl/category/apa-stijl/)). Zoals bijvoorbeeld (Thomas & Ritter, 2022) [^1] .    
+*Figuur 1. Owlette: een fysieke pauzeassistent die samenwerkt met computersoftware.*
 
 ## Inhoudstafel
 
