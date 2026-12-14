@@ -1,8 +1,7 @@
 [← Terug naar hoofdpagina](../README.md)
 
 <p align="center">
-  <img src="img/tijdlijn methodologie.png" width="100%" alt="tijdlijn ontwerpmethodologie">
-</p>
+    <img src="../img/tijdlijn methodologie.png">
 
 # Methodologie
 
