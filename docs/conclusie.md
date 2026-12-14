@@ -9,7 +9,7 @@ Via twee onderzoeksrondes met telkens vier respondenten onderzochten we de vormg
 Semester 1 resulteerde in het concept en eerste ontwerpbeslissingen. De onderzoeken tonen enkel eerste voorkeuren en reacties. Door de beperkte steekproeven en dat we nog niet een volledig functionerend prototype hebben kunnen we nog niet besluiten of Owlette gebruikers effectief vaker laat pauzeren. In semester 2 willen we het concept verder uitwerken, prototypen en testen op gebruiksvriendelijkheid en daadwerkelijk pauzegedrag.
 
 <p align="center">
-    <img src="">
+    <img src="../img/storyboard_conclusie.png">
 
 (aan te vullen na semester 2)
 
