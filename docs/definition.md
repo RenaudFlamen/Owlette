@@ -31,11 +31,11 @@ We testten eerst de geluiden en daarna de schermanimaties. We toonden de voorwer
 | --- | --- | --- |
 | 6 geluidsfragmenten van ongeveer 5 seconden | Beschrijf de eerste reactie en vergelijk die met de ervaring na herhaling. | Wanneer zet een geluid aan tot pauzeren en wanneer wekt het irritatie op? |
 | 10 Figma-animaties van ongeveer 15 seconden | Vergelijk pop-ups, schermfilters en tijdsindicaties. Kies twee favorieten. | Welke melding valt op zonder het werk te hinderen? |
-| 13 geprinte vormkaarten | Vergelijk elk voorwerp tijdens het werken en bij de pauze. Geef scores op vijf voor aantrekkelijkheid, duidelijkheid en geschiktheid voor de werkplek. | Welke verandering begrijpen gebruikers en wat zouden ze op hun bureau zetten? |
+| schetsen van 13 mogelijke vormgevingen in een powerpoint | Vergelijk elk voorwerp tijdens het werken en bij de pauze. Geef scores op vijf voor aantrekkelijkheid, duidelijkheid en geschiktheid voor de werkplek. | Welke verandering begrijpen gebruikers en wat zouden ze op hun bureau zetten? |
 
 ### Wave 2 – De uil bedienen
 
-We toonden zes ontwerpen van de uil, van A tot F. Bij varianten van hetzelfde ontwerp vroegen we wat het verschil maakte voor de herkenbaarheid. Vervolgens gebruikte iedereen hetzelfde eenvoudige model, een kartonnen cilinder met getekende ogen, oren en snavel.
+We toonden zes nieuwe abstractere ontwerpen van de uil, van A tot F. Bij varianten van hetzelfde ontwerp vroegen we wat het verschil maakte voor de herkenbaarheid. Vervolgens gebruikte iedereen hetzelfde eenvoudige model, een kartonnen cilinder met getekende ogen en snavel.
 
 De deelnemers probeerden onder meer een tik op de kop, een druk op de snavel en een draaibeweging uit. We vroegen eerst wat ze verwachtten dat er zou gebeuren. Daarna bespraken we vijf reacties van de uil en vergeleken we geluid met trillingen.
 
