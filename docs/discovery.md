@@ -55,9 +55,9 @@ De vergelijking bracht ons bij het moment tussen **een melding opmerken en het w
 
 ### Wat weten we uit onderzoek?
 
-In een [Belgische bevraging van Partena Professional en iVox](https://www.partena-professional.be/nl/nieuws/vier-op-de-tien-werknemers-slaan-regelmatig-hun-pauze-over-wegens-werkdruk) bij 1.000 werknemers gaf **40,2%** aan regelmatig een pauze over te slaan door werkdruk.
+In een Belgische bevraging van Partena Professional en iVox (2026, 8 oktober) bij 1.000 werknemers gaf **40,2%** aan regelmatig een pauze over te slaan door werkdruk.
 
-Een [meta-analyse van Albulescu et al. (2022)](https://doi.org/10.1371/journal.pone.0272460) over 22 studies koppelt korte pauzes aan meer energie en minder vermoeidheid. Een verbetering van de werkprestaties kwam niet bij alle taken naar voren. Ook bij de overige bronnen hielden we rekening met kleine steekproeven en mogelijke commerciële belangen.
+Een meta-analyse van Albulescu et al. (2022) over 22 studies koppelt korte pauzes aan meer energie en minder vermoeidheid. Een verbetering van de werkprestaties kwam niet bij alle taken naar voren. Ook bij de overige bronnen hielden we rekening met kleine steekproeven en mogelijke commerciële belangen.
 
 Het [onderzoeksrapport](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Discovery%20-%20protocol.pdf) bevat de profielen, productfoto’s, beschrijvingen en alle bronnen.
 
@@ -65,14 +65,9 @@ Het [onderzoeksrapport](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/rep
 
 We richten ons op mensen die tijdens computerwerk **zelf vaker willen pauzeren, maar moeite hebben om te stoppen**. Voor Pauzebuddy willen we een fysieke vooraankondiging combineren met een digitale onderbreking. Zo krijgt de gebruiker al vóór de pauze de kans om een taak af te ronden.
 
-```mermaid
-flowchart LR
-    A["Geconcentreerd werken"] --> B["Fysiek signaal op het bureau"]
-    B --> C{"Klaar om te stoppen?"}
-    C -->|Ja| D["Digitale onderbreking en pauze"]
-    C -->|Nog even afronden| E["Kort uitstel"]
-    E --> D
-```
+<p align="center">
+  <img src="img/pauzemoment.png" width="100%" alt="Owlette - fysieke uil als slimme pauzeassistent op een bureau">
+</p>
 
 | Inzicht | Voorlopige ontwerpkeuze |
 | --- | --- |
@@ -81,5 +76,11 @@ flowchart LR
 | Een gesprek of vergadering is een ongeschikt moment om te stoppen. | Stel de onderbreking uit tot na het gesprek. |
 
 Deze keuzes vormen de basis voor de [design requirements](design_requirements.md). In de [volgende fase](definition.md) onderzoeken we hoe de fysieke en digitale signalen eruit moeten zien. Met een prototype willen we vervolgens nagaan of gebruikers een verplichte onderbreking aanvaarden en of de combinatie beter werkt dan een pauzeapp alleen.
+
+## Bronvermelding
+
+Albulescu, P., Macsinga, I., Rusu, A., Sulea, C., Bodnaru, A., & Tulbure, B. T. (2022). “Give me a break!” A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance. *PLOS ONE, 17*(8), Article e0272460. https://doi.org/10.1371/journal.pone.0272460
+
+Partena Professional. (2026, 8 oktober). *Vier op de tien werknemers slaan regelmatig hun pauze over wegens werkdruk*. https://www.partena-professional.be/nl/nieuws/vier-op-de-tien-werknemers-slaan-regelmatig-hun-pauze-over-wegens-werkdruk
 
 [← Methodologie](methodologie.md) · [Definition →](definition.md)
