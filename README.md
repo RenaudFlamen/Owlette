@@ -28,7 +28,6 @@ De onderzoeksresultaten geven eerste voorkeuren en reacties van deelnemers weer.
 
 ## Hero image
 
-<!-- Vervang onderstaande afbeelding door jullie definitieve render of conceptvisual. -->
 
 <p align="center">
   <img src="img/heroshot owlette.png" width="100%" alt="Owlette - fysieke uil als slimme pauzeassistent op een bureau">
