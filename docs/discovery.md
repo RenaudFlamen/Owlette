@@ -90,4 +90,6 @@ Albulescu, P., Macsinga, I., Rusu, A., Sulea, C., Bodnaru, A., & Tulbure, B. T. 
 
 Partena Professional. (2026, 8 oktober). *Vier op de tien werknemers slaan regelmatig hun pauze over wegens werkdruk*. https://www.partena-professional.be/nl/nieuws/vier-op-de-tien-werknemers-slaan-regelmatig-hun-pauze-over-wegens-werkdruk
 
+
+
 [← Methodologie](methodologie.md) · [Definition →](definition.md)
