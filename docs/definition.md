@@ -23,7 +23,7 @@ Per ronde bevroegen we vier mensen die regelmatig aan een bureau werken (R1–R4
 
 We testten eerst de geluiden en daarna de schermanimaties. We toonden de voorwerpen als laatste om de reacties op de signalen zo min mogelijk te beïnvloeden.
 
-[protocol wave 1](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%201%20-%20protocol.pdf)
+[lees het volledige protocol van wave 1](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%201%20-%20protocol.pdf)
 
 | Testmateriaal | Opdracht | Wat wilden we achterhalen? |
 | --- | --- | --- |
@@ -33,15 +33,15 @@ We testten eerst de geluiden en daarna de schermanimaties. We toonden de voorwer
 
 ### Wave 2 – De uil bedienen
 
-We toonden zes nieuwe abstractere ontwerpen van de uil, van A tot F. Bij varianten van hetzelfde ontwerp vroegen we wat het verschil maakte voor de herkenbaarheid. Vervolgens gebruikte iedereen hetzelfde eenvoudige model, een kartonnen cilinder met getekende ogen en snavel. hier voerden ze simpele interacties op uit om te testen wat de meest voor de hand liggende plaatsen zijn om simpel mee te kunnen werken met ons product
+We toonden zes nieuwe abstractere ontwerpen van de uil, van A tot F. Bij varianten van hetzelfde ontwerp vroegen we wat het verschil maakte voor de herkenbaarheid. Vervolgens gebruikte iedereen hetzelfde eenvoudige model, een kartonnen cilinder met getekende ogen en snavel. hier voerden ze simpele interacties op uit om te testen wat de meest voor de hand liggende plaatsen zijn om simpel mee te kunnen werken met ons product. de Theorie gezien in de lessen over interaction design deed ons nadenken over de beste manier dat we de gebruikers kunnen laten interageren met het product. Voornamelijk het '5-sensen design' van Jinsop Lee (Human Senses & Interfaces, 2026)bracht ons tot de realisatie dat we als ondersteuning of alternatief voor geluid in ons product ook trillingen konden gebruiken. wat een extra zintuig toevoegd aan de signalen dat ons product kan geven.
 
-[protocol wave 2](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%202%20-%20protocol.pdf)
+[lees het volledige protocol van wave 2](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%202%20-%20protocol.pdf)
 
 De deelnemers probeerden onder meer een tik op de kop, een druk op de snavel en een draaibeweging uit. We vroegen eerst wat ze verwachtten dat er zou gebeuren. Daarna bespraken we vijf reacties van de uil en vergeleken we geluid met trillingen.
 
 
 <p align="center">
-    <img src="../img/kartonnen_uil_definition.jpeg.png">
+    <img src="../img/interview_wave_2_foto.jpeg">
 
 
 ## Resultaten
@@ -56,21 +56,19 @@ De deelnemers probeerden onder meer een tik op de kop, een druk op de snavel en 
 
 Drie deelnemers vonden veel voorwerpen te kinderachtig of te informeel. We wilden de associatie van de uil met rust en wijsheid behouden en onderzochten daarom of een abstractere uitvoering beter op een bureau zou passen.
 
-[rapport wave 1](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%201%20-%20rapport.pdf)
+[lees het volledige rapport van wave 1](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%201%20-%20rapport.pdf)
 
 ### Wave 2 – Hoe eenvoudig mag de uil worden?
 
-Alle vier namen ontwerp A op bij hun favorieten. Vooral de snavel en de overgang tussen kop en lichaam maakten de uil herkenbaar. Over de ogen verschilden de meningen. R3 vond ze belangrijk voor de herkenbaarheid, terwijl R4 bij een variant het gevoel had aangestaard te worden.
+Alle vier de deelnemers kozen ontwerp A als een van hun favorieten. De uil moest eenvoudig blijven, maar wel herkenbaar zijn aan de snavel en de overgang tussen kop en lichaam. *“A en F vind ik het mooist omdat ze herkenbaar zijn en niet te druk.”* (R2)
 
-> “A en F vind ik het mooist omdat ze herkenbaar zijn en niet te druk.” — R2
+Ook bij de bediening ging de voorkeur uit naar eenvoudige handelingen. Een tik op de kop kan helpen om een werkperiode bewust af te sluiten. Draaien aan de kop werd eerder gekoppeld aan het instellen van de pauzeduur.
 
-Een tik op de kop betekende voor R1 en R2 dat de pauze begon. R3 verwachtte dat de melding zou stoppen. Die verschillende verwachtingen willen we bij de volgende test controleren.
+Opvallend was dat zichtbare ogen tijdens het werken het gevoel konden geven dat de uil je aanstaart. Als de ogen pas vlak voor de pauze oplichten, krijgen ze een duidelijke functie. *“Hij vraagt duidelijk en vriendelijk aandacht.”* (R3)
 
-R3 vond de oplichtende ogen een vriendelijke manier om aandacht te vragen. Dichtvallende ogen riepen ook vermoeidheid op, maar het uitdoven van licht leek ons makkelijker te missen. Bij de keuze tussen geluid en trillingen woog vooral de aanwezigheid van collega’s door.
+Omdat geluid op kantoor ook collega’s kan storen, kozen we voor een stille trilling als tweede signaal. Pas als de gebruiker daarna blijft doorwerken, verschijnt een centrale schermmelding (Flamen & Margot, 2026).
 
-> “Een trilling merk ik zelf op zonder anderen te storen.” — R2
-
-[rapport wave 1](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%202%20-%20rapport.pdf)
+[lees het volledige rapport van wave 2](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%202%20-%20rapport.pdf)
 
 ## Conclusies & implicaties
 
@@ -87,6 +85,8 @@ We vertaalden de bevindingen naar de volgende [design requirements](design_requi
 
 De interviews geven inzicht in voorkeuren. Met een werkend prototype moeten we nog nagaan of gebruikers de signalen tijdens geconcentreerd werk opmerken en daadwerkelijk pauzeren.
 
+## Bronvermelding
 
+- Baccarne, B., (& Saldien, J.) (2026). Human Senses & Interfaces [Lesslides]. Gebruiksgericht ontwerpen, Universiteit Gent
 
 [← Discovery](discovery.md) · [Conclusie →](conclusie.md)
