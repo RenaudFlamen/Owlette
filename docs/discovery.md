@@ -17,7 +17,7 @@ Nog even een ontwerp afwerken, een laatste mail beantwoorden en dan pauze nemen.
 
 ### Pauzegewoontes verkennen
 
-Het [onderzoeksprotocol](reports%20and%20protocols/Discovery%20-%20protocol.pdf) voorzag drie gesprekken van 15 tot 20 minuten met mensen die regelmatig aan een bureau werken. De vragen gingen over hun werkritme, concrete momenten waarop ze een pauze uitstelden en wat ze al hadden geprobeerd om vaker te stoppen.
+Het [onderzoeksprotocol](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Discovery%20-%20protocol.pdf) voorzag drie gesprekken van 15 tot 20 minuten met mensen die regelmatig aan een bureau werken. De vragen gingen over hun werkritme, concrete momenten waarop ze een pauze uitstelden en wat ze al hadden geprobeerd om vaker te stoppen.
 
 Voor deze verkenning werkten we drie **gesimuleerde interviews** uit. We vergeleken per profiel de gewenste pauzes met wat er tijdens een werkdag gebeurt. Zo konden we mogelijke drempels formuleren om later bij gebruikers te toetsen.
 
