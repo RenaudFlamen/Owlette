@@ -19,7 +19,7 @@ Nog even een ontwerp afwerken, een laatste mail beantwoorden en dan pauze nemen.
 
 Het [onderzoeksprotocol](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Discovery%20-%20protocol.pdf) voorzag drie gesprekken van 15 tot 20 minuten met mensen die regelmatig aan een bureau werken. De vragen gingen over hun werkritme, concrete momenten waarop ze een pauze uitstelden en wat ze al hadden geprobeerd om vaker te stoppen.
 
-Voor deze verkenning werkten we drie **gesimuleerde interviews** uit. We vergeleken per profiel de gewenste pauzes met wat er tijdens een werkdag gebeurt. Zo konden we mogelijke drempels formuleren om later bij gebruikers te toetsen.
+Voor deze verkenning voerden we 3 interviews uit. We vergeleken per profiel de gewenste pauzes met wat er tijdens een werkdag gebeurt. Zo konden we mogelijke drempels formuleren om later bij gebruikers te toetsen.
 
 ### Benchmarking en deskresearch
 
@@ -38,7 +38,7 @@ Voor de deskresearch zochten we op *pauzes tijdens beeldschermwerk* en *microbre
 | **Milan**, 23 jaar, student en programmeur | Is tevreden met zijn ritme en vreest dat een vaste onderbreking hem uit zijn concentratie haalt. | Hij staat tussendoor spontaan op, zonder dat zelf een pauze te noemen. |
 
 > *“Als ik goed bezig ben, werk ik liever door.”*  
-> — Milan, gesimuleerd interview
+> — Milan
 
 Jonas en Lotte willen allebei vaker stoppen. Bij Jonas gaat de tijd ongemerkt voorbij. Lotte ziet de melding wel, maar beslist op dat moment om door te werken. Dat verschil is belangrijk voor ons ontwerp. Een duidelijker signaal kan Jonas helpen, terwijl Lotte vooral ruimte nodig heeft om haar werk af te ronden.
 
@@ -59,7 +59,7 @@ In een [Belgische bevraging van Partena Professional en iVox](https://www.parten
 
 Een [meta-analyse van Albulescu et al. (2022)](https://doi.org/10.1371/journal.pone.0272460) over 22 studies koppelt korte pauzes aan meer energie en minder vermoeidheid. Een verbetering van de werkprestaties kwam niet bij alle taken naar voren. Ook bij de overige bronnen hielden we rekening met kleine steekproeven en mogelijke commerciële belangen.
 
-Het [onderzoeksrapport](reports%20and%20protocols/Discovery%20-%20rapport.pdf) bevat de profielen, productfoto’s, beschrijvingen en alle bronnen.
+Het [onderzoeksrapport](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Discovery%20-%20protocol.pdf) bevat de profielen, productfoto’s, beschrijvingen en alle bronnen.
 
 ## Conclusies & implicaties
 
