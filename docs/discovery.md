@@ -65,12 +65,10 @@ Het [onderzoeksrapport](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/rep
 
 We richten ons op mensen die tijdens computerwerk **zelf vaker willen pauzeren, maar moeite hebben om te stoppen**. Voor Pauzebuddy willen we een fysieke vooraankondiging combineren met een digitale onderbreking. Zo krijgt de gebruiker al vóór de pauze de kans om een taak af te ronden.
 
-
 <p align="center">
-  <img src="img/heroshot owlette.png" width="100%" alt="Owlette - fysieke uil als slimme pauzeassistent op een bureau">
-</p>
+    <img src="../img/pauzemoment.png">
 
-*Figuur 1. Owlette: een fysieke pauzeassistent die samenwerkt met computersoftware.*
+
 
 | Inzicht | Voorlopige ontwerpkeuze |
 | --- | --- |
