@@ -1,7 +1,7 @@
 [← Terug naar hoofdpagina](../README.md)
 
 
-<img src="C:\Users\stanm\OneDrive - UGent\school\2026-2027\project gebruiksgericht ontwerpen\GitHub\PauzeBuddy\img\tijdlijn methodologie.png">
+<img src="../img/tijdlijn methodologie.png">
 
 # Methodologie
 
