@@ -1,7 +1,7 @@
 [← Terug naar hoofdpagina](../README.md)
 
-
-<img src="../img/tijdlijn methodologie.png">
+<p align="center">
+    <img src="../img/tijdlijn methodologie.png">
 
 # Methodologie
 
