@@ -19,10 +19,6 @@ Na een brede vergelijking in wave 1 werkten we de uil in wave 2 verder uit.
 
 Per ronde bevroegen we vier mensen die regelmatig aan een bureau werken (R1–R4). We vergeleken hun voorkeuren en vroegen telkens welke kenmerken hun keuze bepaalden.
 
-![Schematische weergave van een centrale pop-up, twee toestanden van de zandloper en de kartonnen uil.](img/testmateriaal.png)
-
-*Reconstructie van het testmateriaal uit beide rondes.*
-
 ### Wave 1 – Geluid, schermindicatie en vormgeving
 
 We testten eerst de geluiden en daarna de schermanimaties. We toonden de voorwerpen als laatste om de reacties op de signalen zo min mogelijk te beïnvloeden.
@@ -38,6 +34,11 @@ We testten eerst de geluiden en daarna de schermanimaties. We toonden de voorwer
 We toonden zes nieuwe abstractere ontwerpen van de uil, van A tot F. Bij varianten van hetzelfde ontwerp vroegen we wat het verschil maakte voor de herkenbaarheid. Vervolgens gebruikte iedereen hetzelfde eenvoudige model, een kartonnen cilinder met getekende ogen en snavel.
 
 De deelnemers probeerden onder meer een tik op de kop, een druk op de snavel en een draaibeweging uit. We vroegen eerst wat ze verwachtten dat er zou gebeuren. Daarna bespraken we vijf reacties van de uil en vergeleken we geluid met trillingen.
+
+
+<p align="center">
+    <img src="../img/kartonnen_uil_definition.jpeg.png">
+
 
 ## Resultaten
 
