@@ -76,7 +76,11 @@ We richten ons op mensen die tijdens computerwerk **zelf vaker willen pauzeren, 
 | Een taak afwerken kan langer duren dan gepland. | Kondig de pauze vooraf aan en beperk het uitstel. |
 | Een gesprek of vergadering is een ongeschikt moment om te stoppen. | Stel de onderbreking uit tot na het gesprek. |
 
-Deze keuzes vormen de basis voor de [design requirements](design_requirements.md). In de [volgende fase](definition.md) onderzoeken we hoe de fysieke en digitale signalen eruit moeten zien. Met een prototype willen we vervolgens nagaan of gebruikers een verplichte onderbreking aanvaarden en of de combinatie beter werkt dan een pauzeapp alleen.
+Deze keuzes vormen de basis voor de [design requirements](design_requirements.md). In de [volgende fase](definition.md) onderzoeken we hoe de fysieke en digitale signalen eruit moeten zien. Met een prototype willen we vervolgens nagaan of gebruikers een verplichte onderbreking aanvaarden en of de combinatie beter werkt dan een pauzeapp alleen. 
+we stelden ook een quick and dirty storybord op om de interactie met het product duidelijk te maken, en hierop kunnen we verder bouwen in de volgende ontwerpfasen.
+
+<p align= "center">
+    <img scr="../img/storyboard_discovery.png">
 
 ## Bronvermelding
 
