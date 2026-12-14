@@ -41,7 +41,7 @@ De deelnemers probeerden onder meer een tik op de kop, een druk op de snavel en 
 [lees het volledige protocol van wave 2](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%202%20-%20protocol.pdf)
 
 <p align="center">
-    <img src="../img/interview_wave_2_foto.jpeg">
+    <img src="../img/interview_wave_2_foto.jpeg" width="32%">
 
 
 ## Resultaten
