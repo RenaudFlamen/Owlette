@@ -37,7 +37,6 @@ Op basis van het huidige concept verwachten we dat volgende componenten nodig zu
 | Ledverlichting | Oplichtende ogen als visueel signaal | Nog te bepalen |
 | Trilmotor | Tactiele pauzeherinnering | Nog te bepalen |
 | Drukknop of sensor | Registreren van de interactie met de uil | Nog te bepalen |
-| Draaimechanisme | Instellen van variabele functies, zoals de pauzeduur | Nog te bepalen |
 | Voeding | Voorzien van elektrische energie | Nog te bepalen |
 | Communicatiemodule | Verbinding tussen Owlette en de computersoftware | Nog te bepalen |
 
