@@ -23,6 +23,8 @@ Per ronde bevroegen we vier mensen die regelmatig aan een bureau werken (R1–R4
 
 We testten eerst de geluiden en daarna de schermanimaties. We toonden de voorwerpen als laatste om de reacties op de signalen zo min mogelijk te beïnvloeden.
 
+[protocol wave 1](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%201%20-%20protocol.pdf)
+
 | Testmateriaal | Opdracht | Wat wilden we achterhalen? |
 | --- | --- | --- |
 | 6 geluidsfragmenten van ongeveer 5 seconden | Beschrijf de eerste reactie en vergelijk die met de ervaring na herhaling. | Wanneer zet een geluid aan tot pauzeren en wanneer wekt het irritatie op? |
@@ -31,7 +33,9 @@ We testten eerst de geluiden en daarna de schermanimaties. We toonden de voorwer
 
 ### Wave 2 – De uil bedienen
 
-We toonden zes nieuwe abstractere ontwerpen van de uil, van A tot F. Bij varianten van hetzelfde ontwerp vroegen we wat het verschil maakte voor de herkenbaarheid. Vervolgens gebruikte iedereen hetzelfde eenvoudige model, een kartonnen cilinder met getekende ogen en snavel.
+We toonden zes nieuwe abstractere ontwerpen van de uil, van A tot F. Bij varianten van hetzelfde ontwerp vroegen we wat het verschil maakte voor de herkenbaarheid. Vervolgens gebruikte iedereen hetzelfde eenvoudige model, een kartonnen cilinder met getekende ogen en snavel. hier voerden ze simpele interacties op uit om te testen wat de meest voor de hand liggende plaatsen zijn om simpel mee te kunnen werken met ons product
+
+[protocol wave 2](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%202%20-%20protocol.pdf)
 
 De deelnemers probeerden onder meer een tik op de kop, een druk op de snavel en een draaibeweging uit. We vroegen eerst wat ze verwachtten dat er zou gebeuren. Daarna bespraken we vijf reacties van de uil en vergeleken we geluid met trillingen.
 
@@ -52,6 +56,8 @@ De deelnemers probeerden onder meer een tik op de kop, een druk op de snavel en 
 
 Drie deelnemers vonden veel voorwerpen te kinderachtig of te informeel. We wilden de associatie van de uil met rust en wijsheid behouden en onderzochten daarom of een abstractere uitvoering beter op een bureau zou passen.
 
+[rapport wave 1](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%201%20-%20rapport.pdf)
+
 ### Wave 2 – Hoe eenvoudig mag de uil worden?
 
 Alle vier namen ontwerp A op bij hun favorieten. Vooral de snavel en de overgang tussen kop en lichaam maakten de uil herkenbaar. Over de ogen verschilden de meningen. R3 vond ze belangrijk voor de herkenbaarheid, terwijl R4 bij een variant het gevoel had aangestaard te worden.
@@ -63,6 +69,8 @@ Een tik op de kop betekende voor R1 en R2 dat de pauze begon. R3 verwachtte dat 
 R3 vond de oplichtende ogen een vriendelijke manier om aandacht te vragen. Dichtvallende ogen riepen ook vermoeidheid op, maar het uitdoven van licht leek ons makkelijker te missen. Bij de keuze tussen geluid en trillingen woog vooral de aanwezigheid van collega’s door.
 
 > “Een trilling merk ik zelf op zonder anderen te storen.” — R2
+
+[rapport wave 1](https://github.com/RenaudFlamen/PauzeBuddy/blob/main/reports%20and%20protocols/Definition%20-%20wave%202%20-%20rapport.pdf)
 
 ## Conclusies & implicaties
 
